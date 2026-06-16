@@ -12,7 +12,7 @@ Our dataset was collected from YouTube videos about Rap Viet season 3 by using Y
 
 We split the dataset into 4 species: train set with 2110 comments, validation set with 301 comments, test set with 301 comments, and stream set with 301 comments for simulating data streaming with Spark and Kafka.
 
-![Aspect and Sentiment distribution in the dataset](docs/images/aspect-sentiment-distribution.jpg)
+![Aspect and Sentiment distribution in the dataset](docs/images/image1-aspect-sentiment-distribution.jpg)
 
 The raw dataset files follow this format:
 
