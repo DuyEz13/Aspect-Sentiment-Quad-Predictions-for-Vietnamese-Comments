@@ -12,7 +12,7 @@ Our dataset was collected from YouTube videos about Rap Viet season 3 by using Y
 
 We split the dataset into 4 species: train set with 2110 comments, validation set with 301 comments, test set with 301 comments, and stream set with 301 comments for simulating data streaming with Spark and Kafka.
 
-![Aspect and Sentiment distribution in the dataset](docs/images/aspect-sentiment-distribution.png)
+![Aspect and Sentiment distribution in the dataset](docs/images/aspect-sentiment-distribution.jpg)
 
 The raw dataset files follow this format:
 
@@ -38,7 +38,7 @@ The project compares model performance with and without Vietnamese text preproce
 Summary results from `results/preprocess/total_score.txt`:
 
 | Model | Precision | Recall | F1 |
-| --- | ---: | ---: | ---: |
+| :---: | :---: | :---: | :---: |
 | ViT5 | 0.290909 | 0.306011 | 0.298269 |
 | BARTPho | 0.308357 | 0.292349 | 0.300140 |
 
