@@ -39,7 +39,7 @@ Main files:
 
 ## Method
 
-We use the Paraphrase Generation method presented in Aspect Sentiment Quad Predictions as a Paraphrase Generation paper (Zhang et al., 2021). With an input comment, aspect sentiment quad predictions (ASQP) aim to predict aspect category, aspect term, opinion term, and sentiment polarity. This method paraphrases the input comment to neglect unnecessary details and highlight the major sentiment elements: **Aspect category** là **Sentiment polarity** bởi vì **Aspect term** là **Opinion term**.
+We use the **Paraphrase Generation** method presented in **Aspect Sentiment Quad Predictions as a Paraphrase Generation paper (Zhang et al., 2021)**. With an input comment, aspect sentiment quad predictions (ASQP) aim to predict aspect category, aspect term, opinion term, and sentiment polarity. This method paraphrases the input comment to neglect unnecessary details and highlight the major sentiment elements: **Aspect category** là **Sentiment polarity** bởi vì **Aspect term** là **Opinion term**.
 
 For Vietnamese text generation, we use two models: ViT5 and BARTPho.
 
